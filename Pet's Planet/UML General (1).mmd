@@ -1,0 +1,27 @@
+classDiagram
+    class Cita {
+        +int id
+        +string dueño
+        +string mascota
+        +date fecha
+        +string tipo_consulta
+        +string servicios
+    }
+
+    class Database {
+        +supabaseUrl: string
+        +supabaseKey: string
+        +insertar(Cita cita)
+        +consultar() List~Cita~
+    }
+
+    class InterfazUsuario {
+        +txtDueño: input
+        +txtMascota: input
+        +btnConfirmar: button
+        +registrarCita()
+        +actualizarTabla()
+    }
+
+    InterfazUsuario --> Database : Usa para guardar/leer
+    Database ..> Cita : Gestiona registros de citas

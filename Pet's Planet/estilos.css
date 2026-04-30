@@ -1,0 +1,135 @@
+:root {
+    --primario: #20c997; 
+    --primario-dark: #198754;
+    --secundario: #88c5c0;  
+    --fondo: #7eec89;       
+    --texto: #3f4c4f;
+    --blanco: #9fbe92;
+    --borde-radius: 12px;
+}
+
+body {
+    background-color: var(--fondo);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--texto);
+}
+
+header {
+    background: linear-gradient(135deg, #82c270, #66c2b5, #0f4d5e);
+    box-shadow: 0 4px 10px rgba(4, 3, 31, 0.2);
+    border-bottom: 4px solid var(--primario);
+}
+
+#main-title {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(9, 10, 52, 0.3);
+}
+
+.card {
+    background: var(--blanco);
+    border: none;
+    border-radius: var(--borde-radius);
+    box-shadow: 0 8px 24px rgba(8, 45, 70, 0.08); 
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+}
+.form-control, .form-select {
+    border: 2px solid #35aebe;
+    border-radius: 8px;
+    padding: 10px 15px;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--primario);
+    box-shadow: 0 0 0 0.25 margin rgba(32, 201, 151, 0.25);
+    outline: none;
+}
+
+ 
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+#btnConfirmar {
+    background-color: var(--primario);
+    border: none;
+    color: white;
+}
+
+#btnConfirmar:hover {
+    background-color: var(--primario-dark);
+    box-shadow: 0 4px 15px rgba(32, 201, 151, 0.4);
+    transform: scale(1.02);
+}
+
+#btnConsultar {
+    background-color: var(--secundario);
+    border: none;
+    color: white;
+}
+
+#btnConsultar:hover {
+    box-shadow: 0 4px 15px rgba(13, 202, 240, 0.4);
+}
+
+.table-responsive {
+    border-radius: var(--borde-radius);
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: var(--oscuro);
+    color: white;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(32, 201, 151, 0.05); 
+}
+
+.badge-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+.nav-link {
+    color: rgb(23, 8, 89) !important; 
+    font-weight: 500;
+    transition: all 0.4s ease; 
+    position: relative;
+    padding: 8px 15px;
+}
+
+
+.nav-link:hover {
+    color: var(--primario) !important;
+    transform: translateY(-2px); 
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--primario);
+    transition: all 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 80%; 
+}
